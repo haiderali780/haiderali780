@@ -1,86 +1,87 @@
-## Muhammad Haider Ali
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=190&section=header&text=Muhammad%20Haider%20Ali&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20%C2%B7%20AI%20Systems%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Haider Ali" />
 
-**Software Engineer — Backend · AI Systems · Full Stack**
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=I+turn+ambiguous+problems+into+production+systems.;Agents+%C2%B7+RAG+%C2%B7+Tool+calling+%C2%B7+Evals+%C2%B7+Guardrails;4%2B+years+shipping+backends+that+handle+real+money." alt="Typing intro" />
+  </a>
+</p>
 
-4+ years building production backend systems and LLM-powered applications. I turn ambiguous business problems into reliable software — from data models and APIs to agents that call tools, retrieve knowledge, and are measured with evals before they reach users.
+<p align="center">
+  <a href="mailto:muhammadhaiderali782002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/haiderali782002"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Open_to-Remote-2ea44f?style=for-the-badge" alt="Open to remote">
+</p>
 
-· [Email](mailto:muhammadhaiderali782002@gmail.com) · [LinkedIn](https://linkedin.com/in/haiderali782002)
+---
+
+```ts
+const haider = {
+  role:        "Software Engineer — Backend · AI Systems · Full Stack",
+  experience:  "4+ years in production",
+  domains:     ["Fintech", "E-commerce", "Accounting & Payments", "SaaS"],
+  buildsWith:  ["TypeScript", "Python", "NestJS", "FastAPI", "PostgreSQL", "LangGraph"],
+  focus:       ["Agentic workflows", "RAG", "Tool calling", "Guardrails", "Evals"],
+  principle:   "If it touches money or a model, it gets tested.",
+  openTo:      ["Forward Deployed Engineer", "AI Engineer", "Backend Engineer"],
+};
+```
 
 ---
 
 
+### 🧠 How I build AI systems
 
-### What I focus on
+```mermaid
+flowchart LR
+    U([User]) --> GI[Input guardrails]
+    GI --> A{{Agent}}
+    A <--> T[Tools & APIs]
+    A <--> R[(RAG · vector search)]
+    A --> GO[Output guardrails]
+    GO --> U
+    A -.-> E[[Evals & tracing]]
+```
 
-**AI systems**
-- Agentic workflows with tool calling, planning, and human-in-the-loop control
-- Retrieval-augmented generation — chunking, hybrid search, reranking, grounding
-- Guardrails and evaluation — input/output validation, LLM-as-judge, regression evals
-
-**Backend engineering**
-- Multi-tenant SaaS architecture with role-based access control
-- Third-party integrations — OAuth, webhooks, idempotent data sync
-- Background job processing, schema migrations, and correctness-critical financial logic
-
-**Full stack**
-- Typed end-to-end applications with React and Next.js on top of the APIs I build
-
----
-
-### Stack
-
-**Languages**<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-<img src="https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white" alt="SQL">
-
-**Backend**<br>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" alt="NestJS">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/FastAPI-109989?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django">
-
-**AI**<br>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI">
-<img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic">
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangGraph">
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain">
-<img src="https://img.shields.io/badge/RAG-6E40C9?style=flat" alt="RAG">
-<img src="https://img.shields.io/badge/Evals-6E40C9?style=flat" alt="Evals">
-<img src="https://img.shields.io/badge/Guardrails-6E40C9?style=flat" alt="Guardrails">
-
-**Data**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/pgvector-316192?style=flat&logo=postgresql&logoColor=white" alt="pgvector">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis">
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white" alt="MongoDB">
-
-**Frontend**<br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-
-**Infrastructure**<br>
-<img src="https://img.shields.io/badge/Docker-0DB7ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white" alt="AWS">
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white" alt="GitHub Actions">
+Every model-facing feature ships with **guardrails on both sides** and an **eval suite** that runs on every change — the same discipline I apply to financial backends.
 
 ---
 
-### Principles I build by
-- **Correctness first** — idempotent writes, exact money math, explicit failure handling
-- **Measure AI, don't guess** — every model-facing feature ships with evals
-- **Simple over clever** — small focused services, clear boundaries, readable code
+### 🛠 Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,py,js,nestjs,nodejs,fastapi,django,postgres,redis,mongodb,react,nextjs,tailwind,docker,aws,githubactions&perline=8" alt="Tech stack" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/pgvector-316192?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector">
+  <img src="https://img.shields.io/badge/RAG-6E40C9?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/Evals-6E40C9?style=flat-square" alt="Evals">
+  <img src="https://img.shields.io/badge/Guardrails-6E40C9?style=flat-square" alt="Guardrails">
+</p>
+
+---
+
+### 📐 Principles I build by
+
+| | |
+|---|---|
+| **Correctness first** | Idempotent writes, exact money math, explicit failure handling |
+| **Measure AI, don't guess** | Every model-facing feature ships with evals |
+| **Simple over clever** | Small focused services, clear boundaries, readable code |
 
 <!--
-### Selected work
-Uncomment and fill in once your AI projects are public:
+### 🚀 Selected work
 | Project | What it does | Stack |
 |---|---|---|
-| [project-name](https://github.com/haiderali780/project-name) | One-line problem → solution → result | LangGraph · FastAPI · Next.js |
+| [project-name](https://github.com/haiderali780/project-name) | Problem → solution → result | LangGraph · FastAPI · Next.js |
 -->
 
 ---
 
-<sub>Currently exploring: Forward Deployed Engineering roles — building and deploying AI agents, RAG, and evals directly with customers.</sub>
+<p align="center"><sub>Currently exploring <b>Forward Deployed Engineering</b> — building and deploying AI agents, RAG, and evals directly with customers.</sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=100&section=footer" width="100%" alt="" />
