@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=190&section=header&text=Muhammad%20Haider%20Ali&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20%C2%B7%20AI%20Systems%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Haider Ali" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=190&section=header&text=Muhammad%20Haider%20Ali&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20%C2%B7%20AI%20Systems%20%C2%B7%20Reliable%20LLMs%20in%20Production&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Haider Ali" />
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=I+turn+ambiguous+problems+into+production+systems.;Agents+%C2%B7+RAG+%C2%B7+Tool+calling+%C2%B7+Evals+%C2%B7+Guardrails;4%2B+years+shipping+backends+that+handle+real+money." alt="Typing intro" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=I+turn+ambiguous+problems+into+production+systems.;Agentic+workflows+%C2%B7+RAG+%C2%B7+Tool+calling+%C2%B7+Evals;4%2B+years+across+fintech%2C+healthcare+%26+e-commerce." alt="Typing intro" />
   </a>
 </p>
 
