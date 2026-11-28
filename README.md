@@ -1,140 +1,86 @@
+## Muhammad Haider Ali
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Welcome+to+my+digital+playground!;Hello%2C+I'm+Haider%2C+a+Dynamic+Software+Engineer;&center=true&width=600&height=50">
-  </a>
-</p>
+**Software Engineer — Backend · AI Systems · Full Stack**
 
+4+ years building production backend systems and LLM-powered applications. I turn ambiguous business problems into reliable software — from data models and APIs to agents that call tools, retrieve knowledge, and are measured with evals before they reach users.
 
+· [Email](mailto:muhammadhaiderali782002@gmail.com) · [LinkedIn](https://linkedin.com/in/haiderali782002)
 
-
-
+---
 
 
 
-🚀 My Journey
+### What I focus on
 
-🎓 Software Engineer
+**AI systems**
+- Agentic workflows with tool calling, planning, and human-in-the-loop control
+- Retrieval-augmented generation — chunking, hybrid search, reranking, grounding
+- Guardrails and evaluation — input/output validation, LLM-as-judge, regression evals
 
+**Backend engineering**
+- Multi-tenant SaaS architecture with role-based access control
+- Third-party integrations — OAuth, webhooks, idempotent data sync
+- Background job processing, schema migrations, and correctness-critical financial logic
 
+**Full stack**
+- Typed end-to-end applications with React and Next.js on top of the APIs I build
 
+---
 
+### Stack
 
+**Languages**<br>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+<img src="https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white" alt="SQL">
 
-🔹 **Frontend:** React.js, JavaScript, TypeScript, Tailwind CSS, MUI — building responsive, scalable, and user-centric web applications
+**Backend**<br>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" alt="NestJS">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/FastAPI-109989?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django">
 
-🔹 **Backend:** Django, DRF, FastAPI, Node.js, Express.js — designing secure APIs and scalable backend services
+**AI**<br>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI">
+<img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic">
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangGraph">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain">
+<img src="https://img.shields.io/badge/RAG-6E40C9?style=flat" alt="RAG">
+<img src="https://img.shields.io/badge/Evals-6E40C9?style=flat" alt="Evals">
+<img src="https://img.shields.io/badge/Guardrails-6E40C9?style=flat" alt="Guardrails">
 
-🔹 **Databases:** PostgreSQL, MySQL, MongoDB — data modeling, query optimization, and ORM-based development
+**Data**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/pgvector-316192?style=flat&logo=postgresql&logoColor=white" alt="pgvector">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white" alt="MongoDB">
 
-🔹 **DevOps & Cloud:** Docker, CI/CD, AWS — automated deployments, monitoring, and infrastructure scalability
+**Frontend**<br>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
 
-⚡ **Focused on building maintainable, high-performance software systems that solve real-world problems and deliver measurable business impact.**
+**Infrastructure**<br>
+<img src="https://img.shields.io/badge/Docker-0DB7ED?style=flat&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white" alt="AWS">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white" alt="GitHub Actions">
 
+---
 
+### Principles I build by
+- **Correctness first** — idempotent writes, exact money math, explicit failure handling
+- **Measure AI, don't guess** — every model-facing feature ships with evals
+- **Simple over clever** — small focused services, clear boundaries, readable code
 
-
-
-
-### 🛠 &nbsp; Tech Stack  
-<br>
-
-
-
-
-
-<p align="left">  
-
-  <!-- Core Languages -->
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python">
-
-  <!-- Backend Frameworks (Prioritized) -->
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/Django%20REST-ff1709?style=flat&logo=django&logoColor=white&labelColor=gray" alt="Django REST Framework">
-  <img src="https://img.shields.io/badge/fastapi-109989?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/express.js-000000?style=flat&logo=express&logoColor=white" alt="Express.js">
-
-
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB" alt="React">
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white" alt="React Router">
-  <img src="https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white" alt="Redux">
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/MUI-%230081CB.svg?style=flat&logo=material-ui&logoColor=white" alt="MUI">
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white" alt="TailwindCSS">
-
-  <!-- Databases & ORM -->
-  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white" alt="Postgres">
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/ORM-%230072C6.svg?style=flat&logo=databricks&logoColor=white" alt="ORM">
-
-  <!-- DevOps & Tools -->
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/gitlab-%23181717.svg?style=flat&logo=gitlab&logoColor=white" alt="GitLab"/>
-  <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white" alt="Jira">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman">
-
-  <!-- Other Languages -->
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat&logo=kotlin&logoColor=white" alt="Kotlin"/>
-
-  <!-- Data & AI -->
-  <img src="https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white" alt="Plotly">
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white" alt="TensorFlow">
-
-  <!-- Other Tech -->
- 
-  <img src="https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101" alt="Socket.io">
-  <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white" alt="Markdown">
-  <img src="https://img.shields.io/badge/NPM-%23000000.svg?style=flat&logo=npm&logoColor=white" alt="NPM">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white" alt="Apache"/>
-  <img src="https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat&logo=apache-tomcat&logoColor=black" alt="Apache Tomcat"/>
-
-</p>
-
-
-
-
-
-<br>
-<br>
-<p align="left">
-  <img   alt="GIF" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif?raw=true" width="500" height="200" />
-</p>
-
-  
-  
- 
-  <div>
-  <div> </div>
 <!--
-📈 &nbsp; My GitHub Stats
-</div> -->
-
-<!--![](https://github-readme-stats.vercel.app/api?username=haiderali780&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=haiderali780&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=haiderali780&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### Selected work
+Uncomment and fill in once your AI projects are public:
+| Project | What it does | Stack |
+|---|---|---|
+| [project-name](https://github.com/haiderali780/project-name) | One-line problem → solution → result | LangGraph · FastAPI · Next.js |
 -->
 
+---
 
-
-
-  
-
-
-
-
+<sub>Currently exploring: Forward Deployed Engineering roles — building and deploying AI agents, RAG, and evals directly with customers.</sub>
