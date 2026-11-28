@@ -18,15 +18,13 @@
 const haider = {
   role:        "Software Engineer — Backend · AI Systems · Full Stack",
   experience:  "4+ years in production",
-  domains:     ["Fintech", "E-commerce", "Accounting & Payments", "SaaS"],
+  domains:     ["Fintech", "E-commerce", "Healthcare", "Social Media", "SaaS"],
   buildsWith:  ["TypeScript", "Python", "NestJS", "FastAPI", "PostgreSQL", "LangGraph"],
   focus:       ["Agentic workflows", "RAG", "Tool calling", "Guardrails", "Evals"],
   principle:   "If it touches money or a model, it gets tested.",
   openTo:      ["Forward Deployed Engineer", "AI Engineer", "Backend Engineer"],
 };
 ```
-
----
 
 
 ### 🧠 How I build AI systems
