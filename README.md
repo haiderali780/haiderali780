@@ -40,7 +40,7 @@ flowchart LR
     A -.-> E[[Evals & tracing]]
 ```
 
-Every model-facing feature ships with **guardrails on both sides** and an **eval suite** that runs on every change — the same discipline I apply to financial backends.
+Every model-facing feature ships with **guardrails on both sides** and an **eval suite that runs on every change** — because an AI system you can't measure is one you can't trust in production.
 
 ---
 
